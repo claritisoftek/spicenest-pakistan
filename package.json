@@ -1,0 +1,20 @@
+{
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --test scripts/tests.mjs",
+    "build": "esbuild src/jar.js --bundle --minify --format=esm --outfile=public/jar.js"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  },
+  "name": "spicenest-pakistan",
+  "description": "A Pakistani spice store with 108 products, Urdu and Roman Urdu search, interactive 3D jars and a recipe-based shopping cart.",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=24"
+  }
+}
