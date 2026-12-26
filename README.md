@@ -1,5 +1,9 @@
 # SpiceNest Pakistan
 
+**[View live demo ↗](https://claritisoftek.github.io/spicenest-pakistan/)** · [Admin preview](https://claritisoftek.github.io/spicenest-pakistan/admin/)
+
+The GitHub Pages demo runs in your browser. Explore the catalog and try checkout with sample data. The admin preview is a screenshot. No forms send personal details to a server.
+
 A spice storefront for Pakistani kitchens. Browse 108 products across six categories, search by English, Urdu or Roman Urdu names and add ingredients from a recipe.
 
 **Node.js 24 · JavaScript · Three.js · PostgreSQL · Hatchable**
@@ -34,6 +38,10 @@ The local server runs the SQL migrations and sample catalog in an in-memory PGli
 Deploy the `public/`, `pages/`, `lib/`, `api/` and `migrations/` directories and `seed.sql` to a new Hatchable project. The production handlers use Hatchable’s database, storage and route permissions. Only project admins can use the manager. The local adapter in `scripts/` is for development only.
 
 The demo uses cash on delivery and manual order status updates. Review product details, contact information, sample reviews and prices before launch. There is no card processor or courier integration.
+
+## Build the Pages demo
+
+Run `npm ci` and `npm run pages` with Node.js 24.2 or newer. Serve `dist/pages/` through a local HTTP server to preview the site. The `gh-pages` branch holds the published static files. The full application and its backend remain on `main`.
 
 ## License
 

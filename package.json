@@ -2,7 +2,8 @@
   "scripts": {
     "dev": "node scripts/dev.mjs",
     "test": "node --test scripts/tests.mjs",
-    "build": "esbuild src/jar.js --bundle --minify --format=esm --outfile=public/jar.js"
+    "build": "esbuild src/jar.js --bundle --minify --format=esm --outfile=public/jar.js",
+    "pages": "node scripts/pages.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "0.6.4",
